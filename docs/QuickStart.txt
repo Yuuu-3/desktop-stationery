@@ -1,0 +1,73 @@
+﻿Desktop Stationery   /   0.1.0-beta.3   /   Windows 11
+
+简体中文
+
+完整解压 ZIP，双击 DesktopStationery.exe。请把 assets 和 locales 文件夹留在程序旁边。
+在纸上直接写字，拖动上缘移动。右键可以新建便签。选中文字后按 Ctrl+Shift+X 划掉，再按一次取消。
+
+右键选择「纸张样式」→「作业纸」。红线两边都能写，左上角也能写。左栏会按文字宽度缩小字号，缩到一行刚好容纳六个汉字的大小后，继续写就换到下一条横线。各语言共用这个字号下限。右栏独立换行。换用其他纸张时，左栏内容会保留，切回作业纸就能看到。
+
+右键选择「戳到便签针座上」。单击针座，便签会铺在旁边，再点一次收起。单击一张纸放大阅读，滚轮查看长文。把它拖回桌面就能继续写，纸上会留下针孔。超过 12 张时，在底座上滚动鼠标滚轮，或按 PgUp / PgDn 翻页。
+
+右键通知区的黄色便签图标，可切换语言、找回便签、解除透明锁定、选择登录时启动或退出。试用版独立保存和设置自启动。若要复制旧便签，先退出旧版，再从试用版通知区菜单选择「导入旧版便签…」，打开旧版的 notes.xml。建议只导入一次。
+便签自动保存在本机，未加密。更新前先退出并备份文末列出的文件。分享时只发送原始 ZIP。
+
+繁體中文
+
+完整解壓縮 ZIP，開啟 DesktopStationery.exe。請將 assets 和 locales 資料夾留在程式旁。
+直接在紙上寫字，拖曳上緣移動。按右鍵可新增便利貼。選取文字後按 Ctrl+Shift+X 加上刪除線，再按一次取消。
+
+按右鍵選擇「紙張樣式」→「橫線紙」。紅線兩側和左上角都能寫。左欄依文字寬度縮小字級，縮到一行能放六個漢字的大小就停止，再寫下去會換到下一條橫線。所有語言共用這個最小字級。右欄獨立換行。換紙後仍會保留左欄內容，切回橫線紙即可看到。
+
+按右鍵選擇「插上收據針」。按一下針座就能在旁邊攤開便利貼，再按一下收起。按一下紙張可放大，用滾輪閱讀長文。把紙拖回桌面即可繼續寫，紙上會留下針孔。超過 12 張時，在底座上使用滾輪或按 PgUp / PgDn 翻頁。
+
+在通知區的黃色便利貼圖示上按右鍵，可切換語言、找回便利貼、解除鎖定、設定登入時啟動或結束程式。試用版的資料和啟動設定相互獨立。若要複製舊資料，先關閉舊版，再從試用版通知區選單選擇「匯入舊版便利貼…」，開啟舊版的 notes.xml。建議只匯入一次。
+便利貼會自動儲存在本機，未加密。更新前請先結束程式並備份文末列出的檔案。分享時只傳送原始 ZIP。
+
+日本語
+
+ZIP をすべて展開し、DesktopStationery.exe を開きます。assets と locales は実行ファイルと同じフォルダーに置いてください。
+付箋に直接書き込み、上端をドラッグして移動します。右クリックで新しい付箋を作れます。文字を選んで Ctrl+Shift+X を押すと取り消し線が引けます。もう一度押すと元に戻ります。
+
+右クリックで「紙の種類」→「罫線紙」を選びます。赤い縦線の左右と左上の欄に書き込めます。左欄では、全角 6 文字が収まる大きさまで文字が小さくなり、それ以上は次の罫線に折り返します。最小の文字サイズは各言語で共通です。右欄は独立して折り返します。紙を替えても左欄の内容は保存され、罫線紙に戻すと再び表示されます。
+
+右クリックで「伝票差しに留める」を選びます。伝票差しをクリックすると付箋が周りに広がり、もう一度クリックするとまとまります。付箋をクリックして拡大し、ホイールで続きを読めます。デスクトップにドラッグすると、針穴を残したまま再び書き込めます。13 枚以上ある場合は、台座の上でホイールを回すか、PgUp / PgDn でページを切り替えます。
+
+通知領域の黄色い付箋を右クリックすると、言語の変更、再表示、ロック解除、サインイン時の自動起動の設定、終了ができます。ベータ版の保存先と自動起動の設定は旧版と別です。旧版の付箋をコピーするには、旧版を終了してから、ベータ版の通知領域メニューで「旧バージョンの付箋を読み込む…」を選び、旧版の notes.xml を開きます。重複を避けるため、読み込みは一度だけにしてください。
+付箋は端末に自動保存され、暗号化されません。更新前にアプリを終了し、末尾のファイルをバックアップしてください。共有するのは配布用 ZIP のみにしてください。
+
+English
+
+Extract the entire ZIP and open DesktopStationery.exe. Keep the assets and locales folders next to the app.
+Write on the paper, drag the top edge to move it, and right-click for a new note. Select text and press Ctrl+Shift+X to cross it off. Press again to undo.
+
+Right-click and choose Paper style → Ruled. Write on either side of the red line or in the top left corner. The left column reduces the type size to fit the text, down to the size that fits six full-width characters. The same minimum applies in every language. Longer text wraps to the next ruled line. The right column wraps independently. Switch back to Ruled to see your left column again after changing paper.
+
+Right-click and choose File on the spike. Click the spike to spread notes beside it. Click again to gather them. Click a note to enlarge it and scroll to read more. Drag it onto the desktop to keep writing, pinhole and all. For more than 12 notes, scroll over the base or press PgUp / PgDn to change pages.
+
+Right-click the yellow note in the system tray to change languages, show notes, unlock, enable launch at sign-in or quit. The beta keeps its data and startup setting separate from earlier versions. To copy older notes, quit the older app, choose “Import notes from an older version…” in the beta tray menu and open the older notes.xml. Import only once to avoid duplicates.
+Notes are saved automatically on this computer without encryption. Quit the app and back up the files listed below before updating. Share only the original ZIP.
+
+한국어
+
+ZIP 파일의 압축을 모두 풀고 DesktopStationery.exe를 실행하세요. assets와 locales 폴더는 실행 파일 옆에 두세요.
+종이에 바로 쓰고 위쪽 가장자리를 끌어 옮기세요. 우클릭하면 새 메모를 만들 수 있어요. 글자를 선택하고 Ctrl+Shift+X를 누르면 취소선이 생기고 다시 누르면 사라져요.
+
+우클릭하고 ‘종이 종류’ → ‘줄노트’를 선택하세요. 빨간 선 양쪽과 왼쪽 위 칸에 쓸 수 있어요. 왼쪽은 글의 너비에 따라 한 줄에 전각 여섯 글자가 들어가는 크기까지 글자가 작아져요. 모든 언어에 같은 최소 글자 크기를 적용해요. 더 쓰면 다음 줄로 넘어가고 오른쪽은 따로 줄이 바뀌어요. 종이를 바꿔도 왼쪽 내용은 저장돼요. 줄노트로 돌아오면 다시 볼 수 있어요.
+
+우클릭하고 ‘메모꽂이에 꽂기’를 선택하세요. 메모꽂이를 클릭하면 주변에 메모가 펼쳐지고 다시 클릭하면 모여요. 메모를 클릭해 확대하고 휠을 굴려 긴 글을 읽어 보세요. 바탕 화면으로 끌어오면 바늘구멍이 남은 채로 다시 쓸 수 있어요. 13장부터는 받침대 위에서 휠을 굴리거나 PgUp / PgDn을 눌러 페이지를 넘기세요.
+
+알림 영역의 노란 메모 아이콘을 우클릭해 언어 변경, 메모 다시 표시, 잠금 해제, 로그인 시 자동 시작 설정, 종료를 할 수 있어요. 베타 버전의 저장 위치와 자동 시작 설정은 이전 버전과 별개예요. 이전 메모를 복사하려면 이전 버전을 종료한 뒤 베타 버전의 알림 영역 메뉴에서 ‘이전 버전 메모 가져오기…’를 선택하고 이전 버전의 notes.xml을 여세요. 중복을 피하려면 한 번만 가져오세요.
+메모는 컴퓨터에 암호화 없이 자동 저장돼요. 업데이트 전에 앱을 종료하고 아래 파일을 백업하세요. 원본 ZIP만 공유해 주세요.
+
+Ctrl+B          Bold
+Ctrl+U          Underline
+Ctrl+Shift+H    Highlight
+Ctrl+Shift+X    Strikethrough
+
+Local files
+%LOCALAPPDATA%\DesktopStationery\Preview\notes.xml
+%LOCALAPPDATA%\DesktopStationery\Preview\notes.xml.bak
+
+Optional startup shortcut
+DesktopStationery.Preview.lnk

@@ -1,0 +1,37 @@
+﻿# User data and recovery copies
+notes.xml*
+*.bak
+*.tmp
+*.damaged
+*.recovering
+*.log
+*.lnk
+
+# Build and test products
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.pdb
+*.exe
+*.zip
+*.rar
+work/
+outputs/
+frames/
+test.enabled
+test-*.txt
+
+# Local files
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+*.pem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini

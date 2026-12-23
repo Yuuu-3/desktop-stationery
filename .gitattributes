@@ -1,0 +1,11 @@
+* text=auto
+*.md text eol=lf
+*.ps1 text eol=crlf
+*.cs text eol=crlf
+*.csproj text eol=crlf
+*.png binary
+*.gif binary
+*.ico binary
+# Keep the release files byte-identical across Windows checkouts.
+locales/*.json -text
+docs/QuickStart.txt -text
