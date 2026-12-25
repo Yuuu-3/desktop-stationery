@@ -4,6 +4,10 @@
 
 **紙の付箋のように、さっと書いて、捨てたり取っておいたりできる小さなデスクトップアプリです。**
 
+| 捨てる | 取っておいた付箋を見返す |
+| :---: | :---: |
+| ![書き終えた付箋が紙飛行機になって飛んでいく様子](docs/images/discard.gif) | ![五枚の付箋を広げ、レシピを読んでから元に戻す](docs/images/spread.gif) |
+
 ![方眼紙に週末の予定、無地の付箋に今日のやること、罫線紙にプリンのレシピ](docs/images/desk.png)
 
 学生の頃から、やることやその日の予定を付箋に書いて、目につくところに貼るのが習慣でした。パソコンに向かう時間が増えてからも、ドラマでよく見かけたのをまねして、画面にぺたぺた貼っていました。同じことをしていた人、けっこういるんじゃないでしょうか。
@@ -13,6 +17,8 @@
 ## ダウンロード
 
 Windows 11 · .NET Framework 4.8
+
+> **ダウンロードの前に**　このベータ版にはデジタル署名がありません。Microsoft Defender SmartScreen の警告が表示されたり、Windows 11 のスマート アプリ コントロールによって起動がブロックされたりする場合があります。 [Microsoft の解説](https://learn.microsoft.com/ja-jp/windows/apps/package-and-deploy/smartscreen-reputation)
 
 [**Releases**](https://github.com/Yuuu-3/desktop-stationery/releases/tag/v0.1.0-beta.3) から `DesktopStationery-0.1.0-beta.3-Windows.zip` をダウンロードし、すべて展開して `DesktopStationery.exe` を開きます。インストールは不要です。
 
@@ -30,13 +36,6 @@ Windows 11 · .NET Framework 4.8
 
 - **取っておく**　右クリック →「伝票差しに留める」。台座をクリックして広げ、読みたい一枚をクリックして拡大。書き足すときは机にドラッグして戻します。
 - **捨てる**　「付箋を捨てる」で削除を確定すると、紙飛行機になって飛んでいきます。削除は取り消せません。
-
-<details>
-<summary>伝票差しの動きを見る（5 秒）</summary>
-
-![五枚の付箋を広げ、レシピを読んでから元に戻す](docs/images/spread.gif)
-
-</details>
 
 文字を選んで、`Ctrl+Shift+X` で取り消し線、`Ctrl+Shift+H` で蛍光ペン、`Ctrl+B` で太字、`Ctrl+U` で下線。同じキーをもう一度押すと解除できます。
 

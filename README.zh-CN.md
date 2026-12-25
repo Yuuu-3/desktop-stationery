@@ -4,6 +4,10 @@
 
 **像真的便利贴一样，随手记录、丢弃、存档的桌面便利贴小应用。**
 
+| 丢掉便签 | 翻看存档 |
+| :---: | :---: |
+| ![写完的便签折成纸飞机飞走](docs/images/discard.gif) | ![铺开五张便签，读完食谱再收回去](docs/images/spread.gif) |
+
 ![方格纸上的周末计划、纯色纸上的今日待办和作业纸上的布丁食谱](docs/images/desk.png)
 
 从学生时代起，我就习惯把待办和当天的安排写在便利贴上，贴在一眼就能看见的地方。后来，在电脑前待的时间越来越长，我还是照写不误，甚至学着电视剧里常见的样子，把便利贴一张张贴到了屏幕上。这样做过的人，应该还挺多吧。
@@ -13,6 +17,8 @@
 ## 下载
 
 Windows 11 · .NET Framework 4.8
+
+> **下载前请注意**　此测试版未签名。Microsoft Defender SmartScreen 可能会显示警告，Windows 11 的智能应用控制也可能阻止程序运行。 [查看微软说明](https://learn.microsoft.com/zh-cn/windows/apps/package-and-deploy/smartscreen-reputation)
 
 从 [**Releases**](https://github.com/Yuuu-3/desktop-stationery/releases/tag/v0.1.0-beta.3) 下载 `DesktopStationery-0.1.0-beta.3-Windows.zip`，完整解压后双击 `DesktopStationery.exe`，无需安装。
 
@@ -30,13 +36,6 @@ Windows 11 · .NET Framework 4.8
 
 - **保留**　右键 →「戳到便签针座上」。点一下底座铺开便签，想看哪张就点哪张放大。想接着写，拖回桌面就好。
 - **丢掉**　选择「删除便签」并确认后，便签就会折成纸飞机飞走。删除无法撤销。
-
-<details>
-<summary>看看针座动效（5 秒）</summary>
-
-![铺开五张便签，读完食谱再收回去](docs/images/spread.gif)
-
-</details>
 
 选中文字后，按 `Ctrl+Shift+X` 划掉，`Ctrl+Shift+H` 用荧光笔标记，`Ctrl+B` 加粗，`Ctrl+U` 加下划线。再按一次相同的快捷键就能取消。
 
