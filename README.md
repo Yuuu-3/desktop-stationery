@@ -4,11 +4,11 @@
 
 **A little sticky note app for Windows. Jot something down, toss it, or keep it for later, just like a paper note.**
 
+![Three sticky notes showing weekend plans on grid paper, a to-do list on plain paper, and a custard recipe on ruled paper](docs/images/desk-en.png)
+
 | Toss a note | Revisit saved notes |
 | :---: | :---: |
 | ![A finished list folds into a paper airplane and flies away](docs/images/discard-en.gif) | ![Five notes spread out around the spike. The recipe opens for a closer look, then the notes slide back onto the spike.](docs/images/spread-en.gif) |
-
-![Three sticky notes showing weekend plans on grid paper, a to-do list on plain paper, and a custard recipe on ruled paper](docs/images/desk-en.png)
 
 I’ve used sticky notes since I was a student. I’d write down what I needed to do that day and stick the note somewhere I’d see it. When I started spending more time at my computer, I did what I’d seen people do on TV and stuck them all over my screen. I doubt I was the only one.
 
@@ -30,9 +30,9 @@ To bring your notes back every time you sign in, right-click the sticky note ico
 - **Choose your paper** under **Paper style** in the right-click menu. Plain, grid, and ruled paper each come in five colors. On ruled paper, you can write on both sides of the vertical line.
 - **See what’s underneath.** Right-click to hide a note or make all notes translucent. Lock them in translucent mode to click through to the window below. Use the tray icon to show hidden notes or unlock them.
 
-![A to-do list in focus with four translucent notes on a sample desktop](docs/images/desktop-en.png)
+![A four-serving custard recipe on ruled paper, with translucent reminders around a crème caramel recipe page](docs/images/recipe-en.png)
 
-*In this desktop illustration, the note under the pointer stays easy to read while the others fade.*
+*Keeping my own recipe for four handy while I read [the crème caramel recipe on Cookidoo](https://cookidoo.co.uk/recipes/recipe/en-GB/r151870).*
 
 - **Keep a note** by right-clicking it and choosing **File on the spike**. Click the base to spread out your notes. Click one to read it, or drag it back to the desktop to keep writing.
 - **Throw one away** with **Discard note**. Once you confirm, the note folds into a paper airplane and flies away. Deletion is permanent.
